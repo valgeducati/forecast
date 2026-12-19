@@ -19,7 +19,7 @@ class _HomeState extends State<Home> {
         'lat': latitude,
         'lon': longitude,
       }),
-      headers: {'User-Agent': 'Forecast/1.0 (ylari.ainjarv@gmail.com)'},
+      headers: {'User-Agent': 'Forecast/1.0 (valgeducati@gmail.com)'},
     );
     final data = jsonDecode(response.body);
     debugPrint(data.toString());
